@@ -1,0 +1,5368 @@
+{
+ "night": {
+  "layers": [
+   {
+    "name": "moon_sky",
+    "kind": "base",
+    "render": "base",
+    "lights": [
+     {
+      "object": "L_moon",
+      "type": "SUN",
+      "power_W": 0.00027,
+      "lumens": 0.0,
+      "cct_K": 4100.0,
+      "location": [
+       0.0,
+       0.0,
+       8.0
+      ],
+      "px_straight": [
+       785.9,
+       -817.1
+      ]
+     }
+    ],
+    "default": {
+     "weight": 1.0,
+     "cct_K": null,
+     "rgb": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "note": "fixed colour (moon 4100 K lamp + HDRI sky + skyglow, as rendered)"
+    },
+    "rendered_colour": "as the scene (moon 4100 K)",
+    "file": "data/night/moon_sky.webp",
+    "bytes": 1890130,
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "name": "pool",
+    "kind": "base",
+    "render": "base",
+    "lights": [
+     {
+      "object": "L_pool_gobo",
+      "type": "POINT",
+      "power_W": 46.00902,
+      "lumens": null,
+      "cct_K": 6500.0,
+      "location": [
+       -2.4284,
+       1.0055,
+       -0.0906
+      ],
+      "px_straight": [
+       -8074.8,
+       558.6
+      ]
+     },
+     {
+      "object": "L_pool_led_0",
+      "type": "SPOT",
+      "power_W": 7.07445,
+      "lumens": 3500.0,
+      "cct_K": 6500.0,
+      "location": [
+       -2.7384,
+       1.0,
+       -0.57
+      ],
+      "px_straight": null,
+      "beam_deg": 150.0,
+      "blend": 0.3,
+      "radius_m": 0.006000000052154064,
+      "axis": [
+       1.0,
+       0.0,
+       -0.0
+      ],
+      "gate": "dg"
+     },
+     {
+      "object": "L_pool_led_s0",
+      "type": "SPOT",
+      "power_W": 7.07445,
+      "lumens": 3500.0,
+      "cct_K": 6500.0,
+      "location": [
+       -0.5,
+       -1.4884,
+       -0.75
+      ],
+      "px_straight": [
+       1295.9,
+       761.6
+      ],
+      "beam_deg": 150.0,
+      "blend": 0.3,
+      "radius_m": 0.006000000052154064,
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "gate": "dg"
+     },
+     {
+      "object": "L_pool_s_gobo",
+      "type": "POINT",
+      "power_W": 31.62374,
+      "lumens": null,
+      "cct_K": 6500.0,
+      "location": [
+       -0.4914,
+       -1.0548,
+       -0.0898
+      ],
+      "px_straight": [
+       1130.2,
+       541.8
+      ]
+     }
+    ],
+    "default": {
+     "weight": 1.0,
+     "cct_K": 6500,
+     "rgb": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "note": "rendered white = the finals' pool-lamp colour (labelled 6500 K)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "file": "data/night/pool.webp",
+    "bytes": 1803892,
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "name": "uplight_1",
+    "kind": "base",
+    "render": "base",
+    "lights": [
+     {
+      "object": "L_uplight_1",
+      "type": "SPOT",
+      "power_W": 27.39122,
+      "lumens": 350.0,
+      "cct_K": 3000.0,
+      "location": [
+       3.95,
+       1.85,
+       0.0425
+      ],
+      "px_straight": [
+       619.7,
+       536.4
+      ],
+      "beam_deg": 30.0,
+      "blend": 0.4,
+      "radius_m": 0.006000000052154064,
+      "axis": [
+       -0.11886,
+       -0.06699,
+       0.99065
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "default": {
+     "weight": 0.0,
+     "cct_K": 3000,
+     "rgb": [
+      1.7666930374355077,
+      0.8454078698794181,
+      0.27263031520687164
+     ],
+     "note": "off in the final still"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "file": "data/night/uplight_1.webp",
+    "bytes": 1081516,
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "name": "uplight_2",
+    "kind": "base",
+    "render": "base",
+    "lights": [
+     {
+      "object": "L_uplight_2",
+      "type": "SPOT",
+      "power_W": 27.39122,
+      "lumens": 350.0,
+      "cct_K": 3000.0,
+      "location": [
+       4.35,
+       -0.4,
+       0.0425
+      ],
+      "px_straight": [
+       836.5,
+       534.9
+      ],
+      "beam_deg": 30.0,
+      "blend": 0.4,
+      "radius_m": 0.006000000052154064,
+      "axis": [
+       -0.05361,
+       -0.0,
+       0.99856
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "default": {
+     "weight": 0.0,
+     "cct_K": 3000,
+     "rgb": [
+      1.7666930374355077,
+      0.8454078698794181,
+      0.27263031520687164
+     ],
+     "note": "off in the final still"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "file": "data/night/uplight_2.webp",
+    "bytes": 1156364,
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "name": "uplight_3",
+    "kind": "base",
+    "render": "base",
+    "lights": [
+     {
+      "object": "L_uplight_3",
+      "type": "SPOT",
+      "power_W": 27.39122,
+      "lumens": 350.0,
+      "cct_K": 3000.0,
+      "location": [
+       3.75,
+       -2.35,
+       0.0425
+      ],
+      "px_straight": [
+       1035.7,
+       531.6
+      ],
+      "beam_deg": 30.0,
+      "blend": 0.4,
+      "radius_m": 0.006000000052154064,
+      "axis": [
+       -0.14807,
+       0.12989,
+       0.98041
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "default": {
+     "weight": 0.0,
+     "cct_K": 3000,
+     "rgb": [
+      1.7666930374355077,
+      0.8454078698794181,
+      0.27263031520687164
+     ],
+     "note": "off in the final still"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "file": "data/night/uplight_3.webp",
+    "bytes": 676204,
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "name": "path",
+    "kind": "base",
+    "render": "base",
+    "lights": [
+     {
+      "object": "L_path_1",
+      "type": "SPOT",
+      "power_W": 0.32,
+      "lumens": 120.0,
+      "cct_K": 2700.0,
+      "location": [
+       -2.0,
+       3.7,
+       0.5
+      ],
+      "px_straight": [
+       -3164.7,
+       -59.3
+      ],
+      "beam_deg": 180.0,
+      "blend": 1.0,
+      "radius_m": 0.019999999552965164,
+      "axis": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "gate": "tdg"
+     },
+     {
+      "object": "L_path_2",
+      "type": "SPOT",
+      "power_W": 0.32,
+      "lumens": 120.0,
+      "cct_K": 2700.0,
+      "location": [
+       2.1,
+       3.7,
+       0.5
+      ],
+      "px_straight": [
+       302.1,
+       472.2
+      ],
+      "beam_deg": 180.0,
+      "blend": 1.0,
+      "radius_m": 0.019999999552965164,
+      "axis": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "gate": "tdg"
+     },
+     {
+      "object": "L_path_3",
+      "type": "SPOT",
+      "power_W": 0.32,
+      "lumens": 120.0,
+      "cct_K": 2700.0,
+      "location": [
+       3.9,
+       -2.75,
+       0.525
+      ],
+      "px_straight": [
+       1065.7,
+       484.4
+      ],
+      "beam_deg": 180.0,
+      "blend": 1.0,
+      "radius_m": 0.019999999552965164,
+      "axis": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "gate": "tdg"
+     }
+    ],
+    "default": {
+     "weight": 1.0,
+     "cct_K": 2700,
+     "rgb": [
+      1.9293861633865388,
+      0.8050670066190098,
+      0.19295515870029262
+     ],
+     "note": null
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "file": "data/night/path.webp",
+    "bytes": 893186,
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "name": "sub",
+    "kind": "solo",
+    "render": "sub",
+    "lights": [
+     {
+      "object": "L_sub_head",
+      "type": "SPOT",
+      "power_W": 9.93661,
+      "lumens": 400.0,
+      "cct_K": 6000.0,
+      "location": [
+       -0.2522,
+       0.3458,
+       -0.747
+      ],
+      "px_straight": [
+       700.4,
+       742.0
+      ],
+      "beam_deg": 40.0,
+      "blend": 0.6,
+      "radius_m": 0.014999999664723873,
+      "axis": [
+       -0.17101,
+       0.96985,
+       0.17365
+      ],
+      "gate": "dg"
+     }
+    ],
+    "default": {
+     "weight": 1.0,
+     "cct_K": 6000,
+     "rgb": [
+      1.0877732634608548,
+      0.9786216472906242,
+      0.9531939374161185
+     ],
+     "note": null
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "file": "data/night/sub.webp",
+    "bytes": 1674902,
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "name": "spot_00",
+    "kind": "spot",
+    "render": "spots_air0",
+    "lights": [
+     {
+      "object": "L_spot_00",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.59606,
+       0.80286,
+       0.01091
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      0,
+      0
+     ],
+     "u": 0.05555555555555555,
+     "v": 0.875,
+     "px": [
+      88.9,
+      112.5
+     ],
+     "target": [
+      0.6803,
+      4.0,
+      2.3802
+     ],
+     "target_object": "ENV_house",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.596062,
+      0.802864,
+      0.010914
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 0,
+     "name": "spot_00",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     88.9,
+     112.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_00.webp",
+    "bytes": 1036342,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_02",
+    "kind": "spot",
+    "render": "spots_air0",
+    "lights": [
+     {
+      "object": "L_spot_02",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.79014,
+       0.59912,
+       0.12934
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      2,
+      0
+     ],
+     "u": 0.2777777777777778,
+     "v": 0.7499999999999999,
+     "px": [
+      444.4,
+      225.0
+     ],
+     "target": [
+      4.0851,
+      4.003,
+      3.5744
+     ],
+     "target_object": "PALM_1_fronds",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.790142,
+      0.599121,
+      0.12934
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": true,
+     "k": 2,
+     "name": "spot_02",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     444.4,
+     225.0
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_02.webp",
+    "bytes": 838662,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_04",
+    "kind": "spot",
+    "render": "spots_air0",
+    "lights": [
+     {
+      "object": "L_spot_04",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.9335,
+       0.26554,
+       0.24096
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      4,
+      0
+     ],
+     "u": 0.5,
+     "v": 0.875,
+     "px": [
+      800.0,
+      112.5
+     ],
+     "target": [
+      2.829,
+      -0.0428,
+      3.9853
+     ],
+     "target_object": "PALM_3_fronds",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.933502,
+      0.265543,
+      0.240957
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 4,
+     "name": "spot_04",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     800.0,
+     112.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_04.webp",
+    "bytes": 931068,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_06",
+    "kind": "spot",
+    "render": "spots_air0",
+    "lights": [
+     {
+      "object": "L_spot_06",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.96586,
+       -0.21013,
+       0.15154
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      6,
+      0
+     ],
+     "u": 0.7222222222222222,
+     "v": 0.8125,
+     "px": [
+      1155.6,
+      168.8
+     ],
+     "target": [
+      2.7394,
+      -3.3009,
+      3.3104
+     ],
+     "target_object": "PALM_3_fronds",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.965858,
+      -0.210127,
+      0.151544
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": true,
+     "k": 6,
+     "name": "spot_06",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1155.6,
+     168.8
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_06.webp",
+    "bytes": 810240,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_08",
+    "kind": "spot",
+    "render": "spots_air0",
+    "lights": [
+     {
+      "object": "L_spot_08",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.93361,
+       -0.31231,
+       -0.17558
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      8,
+      0
+     ],
+     "u": 0.9444444444444444,
+     "v": 0.8375,
+     "px": [
+      1511.1,
+      146.2
+     ],
+     "target": [
+      -0.0168,
+      -3.1321,
+      1.6073
+     ],
+     "target_object": "ENV_hedge_leaves",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.933613,
+      -0.312313,
+      -0.17558
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 8,
+     "name": "spot_08",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1511.1,
+     146.2
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_08.webp",
+    "bytes": 961818,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_10",
+    "kind": "spot",
+    "render": "spots_air0",
+    "lights": [
+     {
+      "object": "L_spot_10",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.69137,
+       0.71614,
+       -0.09566
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      1,
+      1
+     ],
+     "u": 0.16666666666666666,
+     "v": 0.625,
+     "px": [
+      266.7,
+      337.5
+     ],
+     "target": [
+      1.9959,
+      4.0,
+      1.5119
+     ],
+     "target_object": "ENV_house",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.691366,
+      0.716144,
+      -0.095663
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 10,
+     "name": "spot_10",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     266.7,
+     337.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_10.webp",
+    "bytes": 1065362,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_12",
+    "kind": "spot",
+    "render": "spots_air0",
+    "lights": [
+     {
+      "object": "L_spot_12",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.89284,
+       0.44362,
+       -0.07771
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      3,
+      1
+     ],
+     "u": 0.3888888888888889,
+     "v": 0.575,
+     "px": [
+      622.2,
+      382.5
+     ],
+     "target": [
+      3.8477,
+      1.8502,
+      1.6431
+     ],
+     "target_object": "PALM_1_trunk",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.89284,
+      0.44362,
+      -0.077709
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": true,
+     "k": 12,
+     "name": "spot_12",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     622.2,
+     382.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_12.webp",
+    "bytes": 1077990,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_14",
+    "kind": "spot",
+    "render": "spots_air0",
+    "lights": [
+     {
+      "object": "L_spot_14",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.99861,
+       -0.02256,
+       -0.04765
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      5,
+      1
+     ],
+     "u": 0.6277777777777778,
+     "v": 0.625,
+     "px": [
+      1004.4,
+      337.5
+     ],
+     "target": [
+      3.4567,
+      -2.0617,
+      1.9585
+     ],
+     "target_object": "PALM_3_trunk",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.998609,
+      -0.022561,
+      -0.047647
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 14,
+     "name": "spot_14",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1004.4,
+     337.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_14.webp",
+    "bytes": 1034090,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_16",
+    "kind": "spot",
+    "render": "spots_air0",
+    "lights": [
+     {
+      "object": "L_spot_16",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.92968,
+       -0.23708,
+       -0.28195
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      7,
+      1
+     ],
+     "u": 0.8333333333333334,
+     "v": 0.5875,
+     "px": [
+      1333.3,
+      371.2
+     ],
+     "target": [
+      0.9819,
+      -3.0939,
+      0.8801
+     ],
+     "target_object": "ENV_hedge_leaves",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.929678,
+      -0.237077,
+      -0.281946
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 16,
+     "name": "spot_16",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1333.3,
+     371.2
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_16.webp",
+    "bytes": 1014168,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_01",
+    "kind": "spot",
+    "render": "spots_air1",
+    "lights": [
+     {
+      "object": "L_spot_01",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.67094,
+       0.73954,
+       0.05405
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      1,
+      0
+     ],
+     "u": 0.16666666666666666,
+     "v": 0.875,
+     "px": [
+      266.7,
+      112.5
+     ],
+     "target": [
+      1.0872,
+      3.3766,
+      2.6857
+     ],
+     "target_object": "ENV_house_gutter",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.67094,
+      0.739539,
+      0.054051
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 1,
+     "name": "spot_01",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     266.7,
+     112.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_01.webp",
+    "bytes": 1011810,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_03",
+    "kind": "spot",
+    "render": "spots_air1",
+    "lights": [
+     {
+      "object": "L_spot_03",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.86555,
+       0.46535,
+       0.18514
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      3,
+      0
+     ],
+     "u": 0.3888888888888889,
+     "v": 0.8375,
+     "px": [
+      622.2,
+      146.2
+     ],
+     "target": [
+      2.9209,
+      1.6597,
+      3.7162
+     ],
+     "target_object": "PALM_1_spathe",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.865546,
+      0.465353,
+      0.185139
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 3,
+     "name": "spot_03",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     622.2,
+     146.2
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_03.webp",
+    "bytes": 908634,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_05",
+    "kind": "spot",
+    "render": "spots_air1",
+    "lights": [
+     {
+      "object": "L_spot_05",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.97402,
+       0.01909,
+       0.22566
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      5,
+      0
+     ],
+     "u": 0.6111111111111112,
+     "v": 0.85,
+     "px": [
+      977.8,
+      135.0
+     ],
+     "target": [
+      2.9926,
+      -1.7689,
+      3.8505
+     ],
+     "target_object": "PALM_3_rachis",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.97402,
+      0.019087,
+      0.225655
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": true,
+     "k": 5,
+     "name": "spot_05",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     977.8,
+     135.0
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_05.webp",
+    "bytes": 907070,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_07",
+    "kind": "spot",
+    "render": "spots_air1",
+    "lights": [
+     {
+      "object": "L_spot_07",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.9492,
+       -0.29868,
+       -0.09905
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      7,
+      0
+     ],
+     "u": 0.8333333333333334,
+     "v": 0.7249999999999999,
+     "px": [
+      1333.3,
+      247.5
+     ],
+     "target": [
+      1.2608,
+      -3.461,
+      1.7823
+     ],
+     "target_object": "ENV_hedge_leaves",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.9492,
+      -0.298678,
+      -0.099053
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": true,
+     "k": 7,
+     "name": "spot_07",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1333.3,
+     247.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_07.webp",
+    "bytes": 939452,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_09",
+    "kind": "spot",
+    "render": "spots_air1",
+    "lights": [
+     {
+      "object": "L_spot_09",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.60566,
+       0.78125,
+       -0.15105
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      0,
+      1
+     ],
+     "u": 0.05555555555555555,
+     "v": 0.625,
+     "px": [
+      88.9,
+      337.5
+     ],
+     "target": [
+      0.9379,
+      4.0825,
+      1.1433
+     ],
+     "target_object": "ENV_door_glass",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.605663,
+      0.781252,
+      -0.151053
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 9,
+     "name": "spot_09",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     88.9,
+     337.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_09.webp",
+    "bytes": 1014404,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_11",
+    "kind": "spot",
+    "render": "spots_air1",
+    "lights": [
+     {
+      "object": "L_spot_11",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.80474,
+       0.59146,
+       -0.05064
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      2,
+      1
+     ],
+     "u": 0.2777777777777778,
+     "v": 0.575,
+     "px": [
+      444.4,
+      382.5
+     ],
+     "target": [
+      4.3244,
+      3.9976,
+      1.795
+     ],
+     "target_object": "ENV_wall_north_cap",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.804743,
+      0.59146,
+      -0.050645
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": true,
+     "k": 11,
+     "name": "spot_11",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     444.4,
+     382.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_11.webp",
+    "bytes": 1045920,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_13",
+    "kind": "spot",
+    "render": "spots_air1",
+    "lights": [
+     {
+      "object": "L_spot_13",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.97658,
+       0.20525,
+       -0.06453
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      4,
+      1
+     ],
+     "u": 0.5,
+     "v": 0.5499999999999999,
+     "px": [
+      800.0,
+      405.0
+     ],
+     "target": [
+      5.25,
+      -0.0189,
+      1.7086
+     ],
+     "target_object": "ENV_wall_east",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.976579,
+      0.205252,
+      -0.064532
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": true,
+     "k": 13,
+     "name": "spot_13",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     800.0,
+     405.0
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_13.webp",
+    "bytes": 1087404,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_15",
+    "kind": "spot",
+    "render": "spots_air1",
+    "lights": [
+     {
+      "object": "L_spot_15",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.97359,
+       -0.18034,
+       -0.14002
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      6,
+      1
+     ],
+     "u": 0.7222222222222222,
+     "v": 0.5875,
+     "px": [
+      1155.6,
+      371.2
+     ],
+     "target": [
+      2.6995,
+      -3.0854,
+      1.3797
+     ],
+     "target_object": "ENV_hedge_leaves",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.973588,
+      -0.180338,
+      -0.140016
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 15,
+     "name": "spot_15",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1155.6,
+     371.2
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_15.webp",
+    "bytes": 1015236,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_17",
+    "kind": "spot",
+    "render": "spots_air1",
+    "lights": [
+     {
+      "object": "L_spot_17",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.89021,
+       -0.28044,
+       -0.35901
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      8,
+      1
+     ],
+     "u": 0.9444444444444444,
+     "v": 0.625,
+     "px": [
+      1511.1,
+      337.5
+     ],
+     "target": [
+      0.0893,
+      -3.0937,
+      0.7718
+     ],
+     "target_object": "ENV_hedge_leaves",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.890206,
+      -0.280438,
+      -0.359011
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 17,
+     "name": "spot_17",
+     "water_fraction": 0.0
+    },
+    "bake": null,
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1511.1,
+     337.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_17.webp",
+    "bytes": 998392,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_18",
+    "kind": "spot",
+    "render": "spot_18",
+    "lights": [
+     {
+      "object": "L_spot_18",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.51925,
+       0.69691,
+       -0.49467
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      0,
+      2
+     ],
+     "u": 0.05555555555555555,
+     "v": 0.375,
+     "px": [
+      88.9,
+      562.5
+     ],
+     "target": [
+      -1.1667,
+      1.5,
+      -0.1134
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.51925,
+      0.696907,
+      -0.494671
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 18,
+     "name": "spot_18",
+     "water_fraction": 0.49
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 9917015,
+     "mask_lost": 0.614254051863474,
+     "occluded": 0,
+     "flux_beam": 1.2332721126726578,
+     "flux_in_water": 0.5340293589047658,
+     "mask_seconds": 2.6,
+     "seconds": 35.2,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.4985958933830261,
+     "cache": "layspot_38273ce3c2411a7b.npz"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     88.9,
+     562.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_18.webp",
+    "bytes": 1172088,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_19",
+    "kind": "spot",
+    "render": "spot_19",
+    "lights": [
+     {
+      "object": "L_spot_19",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.56652,
+       0.64601,
+       -0.51159
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      1,
+      2
+     ],
+     "u": 0.16666666666666666,
+     "v": 0.375,
+     "px": [
+      266.7,
+      562.5
+     ],
+     "target": [
+      -0.7184,
+      1.5,
+      -0.6629
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.566516,
+      0.646013,
+      -0.511593
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 19,
+     "name": "spot_19",
+     "water_fraction": 0.665
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 13046625,
+     "mask_lost": 0.414441584720611,
+     "occluded": 0,
+     "flux_beam": 1.2333132172797534,
+     "flux_in_water": 0.6977197089201294,
+     "mask_seconds": 2.8,
+     "seconds": 36.4,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.3884285092353821,
+     "cache": "layspot_ef4a5bbfcfd97f0c.npz"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     266.7,
+     562.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_19.webp",
+    "bytes": 1184032,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_20",
+    "kind": "spot",
+    "render": "spot_20",
+    "lights": [
+     {
+      "object": "L_spot_20",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.65222,
+       0.56974,
+       -0.50001
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      2,
+      2
+     ],
+     "u": 0.2777777777777778,
+     "v": 0.375,
+     "px": [
+      444.4,
+      562.5
+     ],
+     "target": [
+      0.1922,
+      1.5,
+      -1.2628
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.652217,
+      0.569738,
+      -0.500011
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 20,
+     "name": "spot_20",
+     "water_fraction": 0.7833
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 15417633,
+     "mask_lost": 0.2638867737726832,
+     "occluded": 181031,
+     "flux_beam": 1.2332257300751175,
+     "flux_in_water": 0.8038020522562619,
+     "mask_seconds": 2.9,
+     "seconds": 45.0,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.31470921635627747,
+     "cache": "layspot_859d670cc9d29496.npz"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     444.4,
+     562.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_20.webp",
+    "bytes": 1184700,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_21",
+    "kind": "spot",
+    "render": "spot_21",
+    "lights": [
+     {
+      "object": "L_spot_21",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.59202,
+       0.47761,
+       -0.64916
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      3,
+      2
+     ],
+     "u": 0.3888888888888889,
+     "v": 0.3375,
+     "px": [
+      622.2,
+      596.2
+     ],
+     "target": [
+      -0.7737,
+      0.4608,
+      -1.45
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.592018,
+      0.47761,
+      -0.649156
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 21,
+     "name": "spot_21",
+     "water_fraction": 0.9817
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 19730454,
+     "mask_lost": 0.015802274093357657,
+     "occluded": 354084,
+     "flux_beam": 1.2333529267872623,
+     "flux_in_water": 1.0118193726750744,
+     "mask_seconds": 3.2,
+     "seconds": 60.7,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.056487247347831726,
+     "cache": "layspot_c37d6510f41f62eb.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     622.2,
+     596.2
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_21.webp",
+    "bytes": 1159648,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_22",
+    "kind": "spot",
+    "render": "spot_22",
+    "lights": [
+     {
+      "object": "L_spot_22",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.70708,
+       0.35581,
+       -0.6111
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      4,
+      2
+     ],
+     "u": 0.5,
+     "v": 0.375,
+     "px": [
+      800.0,
+      562.5
+     ],
+     "target": [
+      -0.0231,
+      -0.0498,
+      -1.45
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.707077,
+      0.355806,
+      -0.611101
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 22,
+     "name": "spot_22",
+     "water_fraction": 0.8167
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 16031404,
+     "mask_lost": 0.2579132598825596,
+     "occluded": 608860,
+     "flux_beam": 1.233359633937466,
+     "flux_in_water": 0.784194484520183,
+     "mask_seconds": 3.1,
+     "seconds": 60.5,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.21666324138641357,
+     "cache": "layspot_d383520bcaa058c7.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     800.0,
+     562.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_22.webp",
+    "bytes": 1193788,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_23",
+    "kind": "spot",
+    "render": "spot_23",
+    "lights": [
+     {
+      "object": "L_spot_23",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.69223,
+       0.27658,
+       -0.66657
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      5,
+      2
+     ],
+     "u": 0.6111111111111112,
+     "v": 0.375,
+     "px": [
+      977.8,
+      562.5
+     ],
+     "target": [
+      -0.3537,
+      -0.563,
+      -1.45
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.692234,
+      0.276578,
+      -0.666571
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 23,
+     "name": "spot_23",
+     "water_fraction": 0.8667
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 17527502,
+     "mask_lost": 0.1516181814895236,
+     "occluded": 419305,
+     "flux_beam": 1.2333926517175926,
+     "flux_in_water": 0.894970670145682,
+     "mask_seconds": 3.0,
+     "seconds": 54.4,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.23788705468177795,
+     "cache": "layspot_7d7e4309e4cd38de.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     977.8,
+     562.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_23.webp",
+    "bytes": 1188434,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_24",
+    "kind": "spot",
+    "render": "spot_24",
+    "lights": [
+     {
+      "object": "L_spot_24",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.72735,
+       0.13739,
+       -0.67237
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      6,
+      2
+     ],
+     "u": 0.7222222222222222,
+     "v": 0.375,
+     "px": [
+      1155.6,
+      562.5
+     ],
+     "target": [
+      -0.2095,
+      -1.2407,
+      -1.45
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.727352,
+      0.137385,
+      -0.672373
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 24,
+     "name": "spot_24",
+     "water_fraction": 0.4883
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 10048724,
+     "mask_lost": 0.6218868274728095,
+     "occluded": 0,
+     "flux_beam": 1.2333455936173268,
+     "flux_in_water": 0.516441834834557,
+     "mask_seconds": 2.5,
+     "seconds": 40.1,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.5568673014640808,
+     "cache": "layspot_f34425be77814525.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1155.6,
+     562.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_24.webp",
+    "bytes": 1164920,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_25",
+    "kind": "spot",
+    "render": "spot_25",
+    "lights": [
+     {
+      "object": "L_spot_25",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.60272,
+       0.18517,
+       -0.77617
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      7,
+      2
+     ],
+     "u": 0.8333333333333334,
+     "v": 0.3375,
+     "px": [
+      1333.3,
+      596.2
+     ],
+     "target": [
+      -1.1382,
+      -1.113,
+      -1.45
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.602723,
+      0.185167,
+      -0.776169
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 25,
+     "name": "spot_25",
+     "water_fraction": 0.5833
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 11782735,
+     "mask_lost": 0.5121270981118596,
+     "occluded": 0,
+     "flux_beam": 1.2334052469411305,
+     "flux_in_water": 0.6206664776136265,
+     "mask_seconds": 2.9,
+     "seconds": 43.9,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.44015222787857056,
+     "cache": "layspot_c1a20ff25d7648f2.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1333.3,
+     596.2
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_25.webp",
+    "bytes": 1149608,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_26",
+    "kind": "spot",
+    "render": "spot_26",
+    "lights": [
+     {
+      "object": "L_spot_26",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.72955,
+       0.12084,
+       -0.67316
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      8,
+      2
+     ],
+     "u": 0.9444444444444444,
+     "v": 0.44999999999999996,
+     "px": [
+      1511.1,
+      495.0
+     ],
+     "target": [
+      -1.2018,
+      -1.4862,
+      -0.0051
+     ],
+     "target_object": "ENV_coping",
+     "underwater": false,
+     "camera_path": [],
+     "axis": [
+      0.729555,
+      0.120839,
+      -0.673163
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 26,
+     "name": "spot_26",
+     "water_fraction": 0.455
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 9015824,
+     "mask_lost": 0.6866721801198765,
+     "occluded": 0,
+     "flux_beam": 1.2333068692009717,
+     "flux_in_water": 0.4617409080248446,
+     "mask_seconds": 2.8,
+     "seconds": 33.8,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.5861089825630188,
+     "cache": "layspot_6bddc74f00bda88c.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1511.1,
+     495.0
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_26.webp",
+    "bytes": 1166958,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_27",
+    "kind": "spot",
+    "render": "spot_27",
+    "lights": [
+     {
+      "object": "L_spot_27",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.51754,
+       0.67447,
+       -0.52654
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      0,
+      3
+     ],
+     "u": 0.05555555555555555,
+     "v": 0.125,
+     "px": [
+      88.9,
+      787.5
+     ],
+     "target": [
+      -1.0911,
+      1.5,
+      -0.5768
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.517537,
+      0.674474,
+      -0.526536
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 27,
+     "name": "spot_27",
+     "water_fraction": 0.6533
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 12735491,
+     "mask_lost": 0.43389184427793603,
+     "occluded": 0,
+     "flux_beam": 1.2334132706211556,
+     "flux_in_water": 0.6865152490270909,
+     "mask_seconds": 2.5,
+     "seconds": 37.5,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.40193259716033936,
+     "cache": "layspot_7f6d2d17d4f4c462.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     88.9,
+     787.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_27.webp",
+    "bytes": 1170728,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_28",
+    "kind": "spot",
+    "render": "spot_28",
+    "lights": [
+     {
+      "object": "L_spot_28",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.57666,
+       0.63635,
+       -0.51238
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      1,
+      3
+     ],
+     "u": 0.16666666666666666,
+     "v": 0.125,
+     "px": [
+      266.7,
+      787.5
+     ],
+     "target": [
+      -0.6189,
+      1.5,
+      -0.752
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.576656,
+      0.636346,
+      -0.512379
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 28,
+     "name": "spot_28",
+     "water_fraction": 0.6933
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 13485721,
+     "mask_lost": 0.386624274182992,
+     "occluded": 0,
+     "flux_beam": 1.2334477428218162,
+     "flux_in_water": 0.7199289388754264,
+     "mask_seconds": 2.5,
+     "seconds": 37.5,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.3721061050891876,
+     "cache": "layspot_da715a48f015372e.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     266.7,
+     787.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_28.webp",
+    "bytes": 1183842,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_29",
+    "kind": "spot",
+    "render": "spot_29",
+    "lights": [
+     {
+      "object": "L_spot_29",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.66411,
+       0.5703,
+       -0.48345
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      2,
+      3
+     ],
+     "u": 0.2777777777777778,
+     "v": 0.125,
+     "px": [
+      444.4,
+      787.5
+     ],
+     "target": [
+      0.2593,
+      1.5,
+      -1.0811
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.664105,
+      0.570299,
+      -0.483449
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 29,
+     "name": "spot_29",
+     "water_fraction": 0.7483
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 14443925,
+     "mask_lost": 0.32367527218331404,
+     "occluded": 213932,
+     "flux_beam": 1.2333789822545742,
+     "flux_in_water": 0.751380109357156,
+     "mask_seconds": 3.0,
+     "seconds": 52.1,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.3578329086303711,
+     "cache": "layspot_359bcf35b16588fe.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     444.4,
+     787.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_29.webp",
+    "bytes": 1191862,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_30",
+    "kind": "spot",
+    "render": "spot_30",
+    "lights": [
+     {
+      "object": "L_spot_30",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.7676,
+       0.44686,
+       -0.45947
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      3,
+      3
+     ],
+     "u": 0.3888888888888889,
+     "v": 0.125,
+     "px": [
+      622.2,
+      787.5
+     ],
+     "target": [
+      1.37,
+      1.0515,
+      -1.45
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.767596,
+      0.446859,
+      -0.459471
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 30,
+     "name": "spot_30",
+     "water_fraction": 0.6483
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 13208954,
+     "mask_lost": 0.4262703654790266,
+     "occluded": 943648,
+     "flux_beam": 1.233451913922102,
+     "flux_in_water": 0.6074485744422498,
+     "mask_seconds": 2.6,
+     "seconds": 62.8,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.40464356541633606,
+     "cache": "layspot_962b5e3bbbfd17fd.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     622.2,
+     787.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_30.webp",
+    "bytes": 1200370,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_31",
+    "kind": "spot",
+    "render": "spot_31",
+    "lights": [
+     {
+      "object": "L_spot_31",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.80948,
+       0.32664,
+       -0.4879
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      4,
+      3
+     ],
+     "u": 0.4833333333333333,
+     "v": 0.125,
+     "px": [
+      773.3,
+      787.5
+     ],
+     "target": [
+      1.3837,
+      0.1514,
+      -1.45
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.809479,
+      0.326643,
+      -0.487902
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 31,
+     "name": "spot_31",
+     "water_fraction": 0.5833
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 12641997,
+     "mask_lost": 0.5011287418552831,
+     "occluded": 601962,
+     "flux_beam": 1.2333459980853148,
+     "flux_in_water": 0.5661439503049919,
+     "mask_seconds": 3.1,
+     "seconds": 60.8,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.33589452505111694,
+     "cache": "layspot_ed61112ea010a8ed.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     773.3,
+     787.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_31.webp",
+    "bytes": 1201078,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_32",
+    "kind": "spot",
+    "render": "spot_32",
+    "lights": [
+     {
+      "object": "L_spot_32",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.84206,
+       0.14792,
+       -0.5187
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      5,
+      3
+     ],
+     "u": 0.6111111111111112,
+     "v": 0.125,
+     "px": [
+      977.8,
+      787.5
+     ],
+     "target": [
+      1.3237,
+      -1.0175,
+      -1.45
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.842063,
+      0.147923,
+      -0.5187
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 32,
+     "name": "spot_32",
+     "water_fraction": 0.4683
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 10163833,
+     "mask_lost": 0.619017474463001,
+     "occluded": 0,
+     "flux_beam": 1.2332287065888599,
+     "flux_in_water": 0.5031268293691881,
+     "mask_seconds": 3.2,
+     "seconds": 42.7,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.537493884563446,
+     "cache": "layspot_26ded4c49268d55b.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     977.8,
+     787.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_32.webp",
+    "bytes": 1171394,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_33",
+    "kind": "spot",
+    "render": "spot_33",
+    "lights": [
+     {
+      "object": "L_spot_33",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.80369,
+       0.079,
+       -0.58978
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      6,
+      3
+     ],
+     "u": 0.7222222222222222,
+     "v": 0.125,
+     "px": [
+      1155.6,
+      787.5
+     ],
+     "target": [
+      0.3692,
+      -1.5,
+      -1.138
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.803694,
+      0.079002,
+      -0.589775
+     ],
+     "reachable": false,
+     "blocker": "ENV_coping",
+     "moved_down": false,
+     "k": 33,
+     "name": "spot_33",
+     "water_fraction": 0.3767
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 7352097,
+     "mask_lost": 0.7847314689428478,
+     "occluded": 0,
+     "flux_beam": 1.2333037969211833,
+     "flux_in_water": 0.37243427843389076,
+     "mask_seconds": 2.6,
+     "seconds": 36.5,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.6827948093414307,
+     "cache": "layspot_6aa885b15953aae4.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1155.6,
+     787.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_33.webp",
+    "bytes": 1145182,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_34",
+    "kind": "spot",
+    "render": "spot_34",
+    "lights": [
+     {
+      "object": "L_spot_34",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.73234,
+       0.10209,
+       -0.67324
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      7,
+      3
+     ],
+     "u": 0.8333333333333334,
+     "v": 0.125,
+     "px": [
+      1333.3,
+      787.5
+     ],
+     "target": [
+      -0.6393,
+      -1.4733,
+      -0.7686
+     ],
+     "target_object": "ENV_lamp_ring_s",
+     "underwater": true,
+     "camera_path": [
+      "T"
+     ],
+     "axis": [
+      0.732345,
+      0.102092,
+      -0.673237
+     ],
+     "reachable": false,
+     "blocker": "ENV_coping",
+     "moved_down": false,
+     "k": 34,
+     "name": "spot_34",
+     "water_fraction": 0.39
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 7867445,
+     "mask_lost": 0.7596824938342517,
+     "occluded": 0,
+     "flux_beam": 1.2332270384063053,
+     "flux_in_water": 0.39999244672406126,
+     "mask_seconds": 2.5,
+     "seconds": 30.6,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.619055986404419,
+     "cache": "layspot_1172236a1f3d3612.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1333.3,
+     787.5
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_34.webp",
+    "bytes": 1165066,
+    "size": [
+     1280,
+     720
+    ]
+   },
+   {
+    "name": "spot_35",
+    "kind": "spot",
+    "render": "spot_35",
+    "lights": [
+     {
+      "object": "L_spot_35",
+      "type": "SPOT",
+      "power_W": 175.52812,
+      "lumens": 1000.0,
+      "cct_K": 4000.0,
+      "location": [
+       -3.7,
+       -1.9,
+       2.3
+      ],
+      "px_straight": null,
+      "beam_deg": 20.0,
+      "blend": 0.15,
+      "radius_m": 0.02500000037252903,
+      "axis": [
+       0.52562,
+       0.225,
+       -0.82043
+      ],
+      "gate": "tdgv+dg"
+     }
+    ],
+    "aim": {
+     "cell": [
+      8,
+      3
+     ],
+     "u": 0.9444444444444444,
+     "v": 0.19999999999999996,
+     "px": [
+      1511.1,
+      720.0
+     ],
+     "target": [
+      -1.569,
+      -0.9878,
+      -1.45
+     ],
+     "target_object": "ENV_pool_shell",
+     "underwater": true,
+     "camera_path": [
+      "T",
+      "TIR"
+     ],
+     "axis": [
+      0.52562,
+      0.224996,
+      -0.820427
+     ],
+     "reachable": true,
+     "blocker": null,
+     "moved_down": false,
+     "k": 35,
+     "name": "spot_35",
+     "water_fraction": 0.7467
+    },
+    "bake": {
+     "photons": 20000000,
+     "down": 20000000,
+     "hit_surface": 15205923,
+     "mask_lost": 0.285030557532886,
+     "occluded": 0,
+     "flux_beam": 1.2333488311157357,
+     "flux_in_water": 0.8196913941870465,
+     "mask_seconds": 2.5,
+     "seconds": 39.4,
+     "kernel_texels": 1.0,
+     "mask_covered": 0.42957234382629395,
+     "cache": "layspot_d7f1463769eeb812.npz (new)"
+    },
+    "default": {
+     "weight": 0.0,
+     "cct_K": 4000,
+     "rgb": [
+      1.41437363456404,
+      0.9238246736196416,
+      0.5337847758530544
+     ],
+     "note": "spot: page shows one or two at a time; all aims same power (1000 lm, 175.5 W)"
+    },
+    "rendered_colour": "white (1, 1, 1), luminance 1",
+    "aim_px": [
+     1511.1,
+     720.0
+    ],
+    "beam_deg": 20.0,
+    "file": "data/night/spot_35.webp",
+    "bytes": 1148906,
+    "size": [
+     1280,
+     720
+    ]
+   }
+  ],
+  "encoding": {
+   "type": "RGBE",
+   "container": "webp lossless",
+   "mantissa_bits": 7,
+   "decode": "a = alpha byte; rgb = a > 0 ? rgb_byte / 256 * 2^(a - 128) : 0 (bytes hold the centres of the quantisation bins)",
+   "units": "linear Rec.709 scene-referred, pre-exposure (film exposure 0); lights rendered white (luminance 1)",
+   "load": "premultiplyAlpha none, colorSpaceConversion none, UNPACK_COLORSPACE_CONVERSION_WEBGL NONE",
+   "floor_zeroed": 1e-07
+  },
+  "roundtrip_rel_err_p99": {
+   "moon_sky": 0.01387485637254638,
+   "pool": 0.009673462667174428,
+   "uplight_1": 0.05960464492587789,
+   "uplight_2": 0.05960464492587789,
+   "uplight_3": 0.05960464492587789,
+   "path": 0.05960464492587789,
+   "sub": 0.010823452878796245,
+   "spot_00": 0.05960464492587789,
+   "spot_02": 0.05960464492587789,
+   "spot_04": 0.05960464492587789,
+   "spot_06": 0.06467342944191246,
+   "spot_08": 0.05960464492587789,
+   "spot_10": 0.05960464492587789,
+   "spot_12": 0.05960464492587789,
+   "spot_14": 0.05960464492587789,
+   "spot_16": 0.0582275384935107,
+   "spot_01": 0.05960464492587789,
+   "spot_03": 0.05960464492587789,
+   "spot_05": 0.05960464492587789,
+   "spot_07": 0.05960464492587789,
+   "spot_09": 0.05960464492587789,
+   "spot_11": 0.05960464492587789,
+   "spot_13": 0.05960464492587789,
+   "spot_15": 0.05960464492587789,
+   "spot_17": 0.05960464492587789,
+   "spot_18": 0.010597253583549461,
+   "spot_19": 0.010919396464133493,
+   "spot_20": 0.011038044304991132,
+   "spot_21": 0.01057350301356071,
+   "spot_22": 0.011029371593637283,
+   "spot_23": 0.011111075521704292,
+   "spot_24": 0.01146577352613441,
+   "spot_25": 0.011276960742037571,
+   "spot_26": 0.01133229939904628,
+   "spot_27": 0.010860746877828942,
+   "spot_28": 0.010938840974738457,
+   "spot_29": 0.011314374652278273,
+   "spot_30": 0.011171878696114282,
+   "spot_31": 0.011417253086435056,
+   "spot_32": 0.011645179788230809,
+   "spot_33": 0.0110859893947672,
+   "spot_34": 0.011083952900567871,
+   "spot_35": 0.011034303612159315
+  },
+  "res": [
+   1600,
+   900
+  ],
+  "camera": {
+   "name": "CAM_main",
+   "lens": 14.0,
+   "sensor": 36.0,
+   "fstop": 11.0,
+   "focus": 0.550000011920929
+  },
+  "develop_final": {
+   "exposure": 7.2,
+   "look": "AgX - Medium High Contrast",
+   "nd_grad": {
+    "stops": 5.3,
+    "centre": 0.39,
+    "width": 0.06
+   },
+   "white_balance_gains": [
+    0.8496434205029022,
+    1.0,
+    1.1258138205063952
+   ],
+   "white_balance_K": 5500.0,
+   "vignette_corner_EV": -0.7,
+   "glare": {
+    "k": 0.02,
+    "sigmas_px_at_2560": [
+     2.0,
+     8.0,
+     24.0
+    ],
+    "weights": [
+     0.55,
+     0.3,
+     0.15
+    ]
+   },
+   "grain": {
+    "snr_mid": 60.0,
+    "read": 0.0006,
+    "corr_px": 0.6,
+    "seed": 6
+   }
+  },
+  "validation": {
+   "moon_sky": {
+    "weight": 1.0,
+    "color": null,
+    "rgb": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "pool": {
+    "weight": 1.0,
+    "color": [
+     0.45,
+     0.8,
+     1.0
+    ],
+    "rgb": [
+     0.45,
+     0.8,
+     1.0
+    ]
+   },
+   "sub": {
+    "weight": 1.0,
+    "color": "cct",
+    "rgb": [
+     1.0877732634608548,
+     0.9786216472906242,
+     0.9531939374161185
+    ]
+   },
+   "uplight_1": {
+    "weight": 0.5,
+    "color": "cct",
+    "rgb": [
+     1.7666930374355077,
+     0.8454078698794181,
+     0.27263031520687164
+    ]
+   },
+   "uplight_2": {
+    "weight": 0.5,
+    "color": "cct",
+    "rgb": [
+     1.7666930374355077,
+     0.8454078698794181,
+     0.27263031520687164
+    ]
+   },
+   "uplight_3": {
+    "weight": 0.5,
+    "color": "cct",
+    "rgb": [
+     1.7666930374355077,
+     0.8454078698794181,
+     0.27263031520687164
+    ]
+   },
+   "path": {
+    "weight": 1.0,
+    "color": "cct",
+    "rgb": [
+     1.9293861633865388,
+     0.8050670066190098,
+     0.19295515870029262
+    ]
+   },
+   "spot_02": {
+    "weight": 2.0,
+    "color": "cct:4000",
+    "rgb": [
+     1.41437363456404,
+     0.9238246736196416,
+     0.5337847758530544
+    ]
+   },
+   "spot_27": {
+    "weight": 1.0,
+    "color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "rgb": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "defaults": {
+   "moon_sky": {
+    "weight": 1.0
+   },
+   "pool": {
+    "weight": 1.0,
+    "cct_K": 6500
+   },
+   "sub": {
+    "weight": 1.0,
+    "cct_K": 6000
+   },
+   "path": {
+    "weight": 1.0,
+    "cct_K": 2700
+   },
+   "uplight_1": {
+    "weight": 0.0,
+    "cct_K": 3000
+   },
+   "uplight_2": {
+    "weight": 0.0,
+    "cct_K": 3000
+   },
+   "uplight_3": {
+    "weight": 0.0,
+    "cct_K": 3000
+   },
+   "spot": {
+    "weight": 0.0,
+    "cct_K": 4000
+   }
+  }
+ },
+ "day": {
+  "frames": [
+   {
+    "i": 0,
+    "file": "data/day/sun_00.webp",
+    "time_local": "06:00 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 2.902,
+    "sun_elevation_geometric_deg": 2.658,
+    "sun_azimuth_compass_deg": 63.675,
+    "sun_phi_scene_deg": 67.325,
+    "sky_sun_rotation_deg": 22.675,
+    "lamp": {
+     "strength": 44.276058197021484,
+     "color": [
+      1.0,
+      0.41224953532218933,
+      0.029841074720025063
+     ]
+    },
+    "bake": {
+     "cache": "day_0a177e4dc9443b11.npz",
+     "photons": 95530176,
+     "seconds": 291.0,
+     "floor_mean_E": [
+      3.7870618698998613e-19,
+      2.7376041265749397e-19,
+      2.1911219557659828e-20
+     ],
+     "mask_covered": 1.0,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 84.7,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 89.7,
+    "bytes": 64958
+   },
+   {
+    "i": 1,
+    "file": "data/day/sun_01.webp",
+    "time_local": "06:25 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 7.55,
+    "sun_elevation_geometric_deg": 7.433,
+    "sun_azimuth_compass_deg": 66.861,
+    "sun_phi_scene_deg": 64.139,
+    "sky_sun_rotation_deg": 25.861,
+    "lamp": {
+     "strength": 92.09428405761719,
+     "color": [
+      1.0,
+      0.6083214282989502,
+      0.20926715433597565
+     ]
+    },
+    "bake": {
+     "cache": "day_a602d32f972c4e6e.npz",
+     "photons": 95530176,
+     "seconds": 292.3,
+     "floor_mean_E": [
+      2.8919443966499706e-18,
+      3.0150948394517123e-18,
+      1.1420884785471184e-18
+     ],
+     "mask_covered": 1.0,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 85.3,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 88.0,
+    "bytes": 105600
+   },
+   {
+    "i": 2,
+    "file": "data/day/sun_02.webp",
+    "time_local": "06:50 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 12.395,
+    "sun_elevation_geometric_deg": 12.321,
+    "sun_azimuth_compass_deg": 69.904,
+    "sun_phi_scene_deg": 61.096,
+    "sky_sun_rotation_deg": 28.904,
+    "lamp": {
+     "strength": 114.28748321533203,
+     "color": [
+      1.0,
+      0.6960147619247437,
+      0.34823986887931824
+     ]
+    },
+    "bake": {
+     "cache": "day_4cab0722f4d7f0a2.npz",
+     "photons": 95530176,
+     "seconds": 293.5,
+     "floor_mean_E": [
+      7.915956334732414e-18,
+      9.279351816289267e-18,
+      5.0965662243561544e-18
+     ],
+     "mask_covered": 1.0,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 85.0,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 87.5,
+    "bytes": 133838
+   },
+   {
+    "i": 3,
+    "file": "data/day/sun_03.webp",
+    "time_local": "07:15 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 17.355,
+    "sun_elevation_geometric_deg": 17.302,
+    "sun_azimuth_compass_deg": 72.84,
+    "sun_phi_scene_deg": 58.16,
+    "sky_sun_rotation_deg": 31.84,
+    "lamp": {
+     "strength": 126.20829010009766,
+     "color": [
+      1.0,
+      0.7420021295547485,
+      0.44041141867637634
+     ]
+    },
+    "bake": {
+     "cache": "day_bffad569d01f6aa9.npz",
+     "photons": 95530176,
+     "seconds": 295.4,
+     "floor_mean_E": [
+      1.4930978979135348e-17,
+      1.8352394861640458e-17,
+      1.1921776147186851e-17
+     ],
+     "mask_covered": 0.9912251830101013,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 84.8,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 87.5,
+    "bytes": 137772
+   },
+   {
+    "i": 4,
+    "file": "data/day/sun_04.webp",
+    "time_local": "07:40 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 22.403,
+    "sun_elevation_geometric_deg": 22.362,
+    "sun_azimuth_compass_deg": 75.706,
+    "sun_phi_scene_deg": 55.294,
+    "sky_sun_rotation_deg": 34.706,
+    "lamp": {
+     "strength": 133.4688720703125,
+     "color": [
+      1.0,
+      0.7695310115814209,
+      0.5030670166015625
+     ]
+    },
+    "bake": {
+     "cache": "day_1cf13afabbfa39f7.npz",
+     "photons": 95530176,
+     "seconds": 275.4,
+     "floor_mean_E": [
+      1.3858331441879272,
+      1.7344783544540405,
+      1.2368495464324951
+     ],
+     "mask_covered": 0.922933042049408,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 82.9,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 85.5,
+    "bytes": 151560
+   },
+   {
+    "i": 5,
+    "file": "data/day/sun_05.webp",
+    "time_local": "08:05 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 27.519,
+    "sun_elevation_geometric_deg": 27.487,
+    "sun_azimuth_compass_deg": 78.541,
+    "sun_phi_scene_deg": 52.459,
+    "sky_sun_rotation_deg": 37.541,
+    "lamp": {
+     "strength": 138.30276489257812,
+     "color": [
+      1.0,
+      0.7875447869300842,
+      0.5474352240562439
+     ]
+    },
+    "bake": {
+     "cache": "day_88306af6145be692.npz",
+     "photons": 95530176,
+     "seconds": 318.1,
+     "floor_mean_E": [
+      6.728075981140137,
+      8.47542953491211,
+      6.407411575317383
+     ],
+     "mask_covered": 0.8354130983352661,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 81.8,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 84.3,
+    "bytes": 163894
+   },
+   {
+    "i": 6,
+    "file": "data/day/sun_06.webp",
+    "time_local": "08:30 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 32.69,
+    "sun_elevation_geometric_deg": 32.664,
+    "sun_azimuth_compass_deg": 81.391,
+    "sun_phi_scene_deg": 49.609,
+    "sky_sun_rotation_deg": 40.391,
+    "lamp": {
+     "strength": 141.7003173828125,
+     "color": [
+      1.0,
+      0.8000762462615967,
+      0.5799773335456848
+     ]
+    },
+    "bake": {
+     "cache": "day_cb334ef8bc61fa2f.npz",
+     "photons": 95530176,
+     "seconds": 301.7,
+     "floor_mean_E": [
+      12.550783157348633,
+      15.77192497253418,
+      12.393691062927246
+     ],
+     "mask_covered": 0.7742931842803955,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 81.4,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 84.0,
+    "bytes": 174732
+   },
+   {
+    "i": 7,
+    "file": "data/day/sun_07.webp",
+    "time_local": "08:55 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 37.901,
+    "sun_elevation_geometric_deg": 37.88,
+    "sun_azimuth_compass_deg": 84.308,
+    "sun_phi_scene_deg": 46.692,
+    "sky_sun_rotation_deg": 43.308,
+    "lamp": {
+     "strength": 144.18751525878906,
+     "color": [
+      1.0,
+      0.8091595768928528,
+      0.6044818758964539
+     ]
+    },
+    "bake": {
+     "cache": "day_070fcc9da7c29074.npz",
+     "photons": 95530176,
+     "seconds": 316.9,
+     "floor_mean_E": [
+      18.692110061645508,
+      23.34419059753418,
+      18.84567642211914
+     ],
+     "mask_covered": 0.7493429780006409,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 81.0,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 83.7,
+    "bytes": 171104
+   },
+   {
+    "i": 8,
+    "file": "data/day/sun_08.webp",
+    "time_local": "09:20 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 43.14,
+    "sun_elevation_geometric_deg": 43.122,
+    "sun_azimuth_compass_deg": 87.362,
+    "sun_phi_scene_deg": 43.638,
+    "sky_sun_rotation_deg": 46.362,
+    "lamp": {
+     "strength": 146.05105590820312,
+     "color": [
+      1.0,
+      0.8159416317939758,
+      0.623292863368988
+     ]
+    },
+    "bake": {
+     "cache": "day_084b167693855fa4.npz",
+     "photons": 95530176,
+     "seconds": 310.1,
+     "floor_mean_E": [
+      23.025325775146484,
+      28.534536361694336,
+      23.48694610595703
+     ],
+     "mask_covered": 0.7496316432952881,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 82.2,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 84.7,
+    "bytes": 171298
+   },
+   {
+    "i": 9,
+    "file": "data/day/sun_09.webp",
+    "time_local": "09:45 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 48.393,
+    "sun_elevation_geometric_deg": 48.378,
+    "sun_azimuth_compass_deg": 90.648,
+    "sun_phi_scene_deg": 40.352,
+    "sky_sun_rotation_deg": 49.648,
+    "lamp": {
+     "strength": 147.48397827148438,
+     "color": [
+      1.0,
+      0.8211033940315247,
+      0.637917697429657
+     ]
+    },
+    "bake": {
+     "cache": "day_e73bb05d801b2343.npz",
+     "photons": 95530176,
+     "seconds": 306.1,
+     "floor_mean_E": [
+      24.9122314453125,
+      30.616878509521484,
+      25.563995361328125
+     ],
+     "mask_covered": 0.7618128061294556,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 82.9,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 85.5,
+    "bytes": 174300
+   },
+   {
+    "i": 10,
+    "file": "data/day/sun_10.webp",
+    "time_local": "10:10 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 53.643,
+    "sun_elevation_geometric_deg": 53.63,
+    "sun_azimuth_compass_deg": 94.31,
+    "sun_phi_scene_deg": 36.69,
+    "sky_sun_rotation_deg": 53.31,
+    "lamp": {
+     "strength": 148.5865020751953,
+     "color": [
+      1.0,
+      0.8250701427459717,
+      0.6493400931358337
+     ]
+    },
+    "bake": {
+     "cache": "day_b10a38b38315a142.npz",
+     "photons": 95530176,
+     "seconds": 301.3,
+     "floor_mean_E": [
+      24.307544708251953,
+      29.63233757019043,
+      25.00606918334961
+     ],
+     "mask_covered": 0.7866452932357788,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 83.0,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 85.6,
+    "bytes": 176128
+   },
+   {
+    "i": 11,
+    "file": "data/day/sun_11.webp",
+    "time_local": "10:35 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 58.864,
+    "sun_elevation_geometric_deg": 58.854,
+    "sun_azimuth_compass_deg": 98.573,
+    "sun_phi_scene_deg": 32.427,
+    "sky_sun_rotation_deg": 57.573,
+    "lamp": {
+     "strength": 149.4416961669922,
+     "color": [
+      1.0,
+      0.8281239867210388,
+      0.6582469344139099
+     ]
+    },
+    "bake": {
+     "cache": "day_bdcff6f98d211588.npz",
+     "photons": 95530176,
+     "seconds": 297.9,
+     "floor_mean_E": [
+      26.2567138671875,
+      31.77334976196289,
+      27.026254653930664
+     ],
+     "mask_covered": 0.789610743522644,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 83.4,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 86.1,
+    "bytes": 177510
+   },
+   {
+    "i": 12,
+    "file": "data/day/sun_12.webp",
+    "time_local": "11:00 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 64.019,
+    "sun_elevation_geometric_deg": 64.011,
+    "sun_azimuth_compass_deg": 103.83,
+    "sun_phi_scene_deg": 27.17,
+    "sky_sun_rotation_deg": 62.83,
+    "lamp": {
+     "strength": 150.09506225585938,
+     "color": [
+      1.0,
+      0.8304587602615356,
+      0.6651140451431274
+     ]
+    },
+    "bake": {
+     "cache": "day_1feed6f0e11d058d.npz",
+     "photons": 95530176,
+     "seconds": 320.4,
+     "floor_mean_E": [
+      29.127653121948242,
+      35.02294921875,
+      29.96816635131836
+     ],
+     "mask_covered": 0.7795464396476746,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 83.4,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 86.0,
+    "bytes": 183926
+   },
+   {
+    "i": 13,
+    "file": "data/day/sun_13.webp",
+    "time_local": "11:25 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 69.039,
+    "sun_elevation_geometric_deg": 69.032,
+    "sun_azimuth_compass_deg": 110.817,
+    "sun_phi_scene_deg": 20.183,
+    "sky_sun_rotation_deg": 69.817,
+    "lamp": {
+     "strength": 150.5835418701172,
+     "color": [
+      1.0,
+      0.8321977257728577,
+      0.6702678203582764
+     ]
+    },
+    "bake": {
+     "cache": "day_e050366beb3855c7.npz",
+     "photons": 95530176,
+     "seconds": 333.5,
+     "floor_mean_E": [
+      36.329349517822266,
+      43.45795440673828,
+      37.347434997558594
+     ],
+     "mask_covered": 0.7283380031585693,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 83.3,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 85.9,
+    "bytes": 195576
+   },
+   {
+    "i": 14,
+    "file": "data/day/sun_14.webp",
+    "time_local": "11:50 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 73.774,
+    "sun_elevation_geometric_deg": 73.769,
+    "sun_azimuth_compass_deg": 121.036,
+    "sun_phi_scene_deg": 9.964,
+    "sky_sun_rotation_deg": 80.036,
+    "lamp": {
+     "strength": 150.92958068847656,
+     "color": [
+      1.0,
+      0.8334254026412964,
+      0.673934817314148
+     ]
+    },
+    "bake": {
+     "cache": "day_d6dbd425f0856f17.npz",
+     "photons": 95530176,
+     "seconds": 332.4,
+     "floor_mean_E": [
+      42.9594841003418,
+      51.192047119140625,
+      44.12399673461914
+     ],
+     "mask_covered": 0.634705662727356,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 83.2,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 85.8,
+    "bytes": 199132
+   },
+   {
+    "i": 15,
+    "file": "data/day/sun_15.webp",
+    "time_local": "12:15 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 77.867,
+    "sun_elevation_geometric_deg": 77.863,
+    "sun_azimuth_compass_deg": 137.638,
+    "sun_phi_scene_deg": -6.638,
+    "sky_sun_rotation_deg": 96.638,
+    "lamp": {
+     "strength": 151.14984130859375,
+     "color": [
+      1.0,
+      0.8342094421386719,
+      0.6762725114822388
+     ]
+    },
+    "bake": {
+     "cache": "day_caafeba1b95b7879.npz",
+     "photons": 95530176,
+     "seconds": 344.6,
+     "floor_mean_E": [
+      50.3096923828125,
+      59.79545593261719,
+      51.63979721069336
+     ],
+     "mask_covered": 0.5588640570640564,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 82.6,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 85.5,
+    "bytes": 196492
+   },
+   {
+    "i": 16,
+    "file": "data/day/sun_16.webp",
+    "time_local": "12:40 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 80.435,
+    "sun_elevation_geometric_deg": 80.432,
+    "sun_azimuth_compass_deg": 165.308,
+    "sun_phi_scene_deg": -34.308,
+    "sky_sun_rotation_deg": 124.308,
+    "lamp": {
+     "strength": 151.25201416015625,
+     "color": [
+      1.0,
+      0.8345760703086853,
+      0.6773703694343567
+     ]
+    },
+    "bake": {
+     "cache": "day_be887a41de96796d.npz",
+     "photons": 95530176,
+     "seconds": 332.9,
+     "floor_mean_E": [
+      55.36438751220703,
+      65.72103881835938,
+      56.80575180053711
+     ],
+     "mask_covered": 0.7084264159202576,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 82.1,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 84.7,
+    "bytes": 205682
+   },
+   {
+    "i": 17,
+    "file": "data/day/sun_17.webp",
+    "time_local": "13:05 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 80.189,
+    "sun_elevation_geometric_deg": 80.187,
+    "sun_azimuth_compass_deg": 199.845,
+    "sun_phi_scene_deg": -68.845,
+    "sky_sun_rotation_deg": 158.845,
+    "lamp": {
+     "strength": 151.24288940429688,
+     "color": [
+      1.0,
+      0.8345431089401245,
+      0.6772756576538086
+     ]
+    },
+    "bake": {
+     "cache": "day_ee1dd73be4f2fae1.npz",
+     "photons": 95530176,
+     "seconds": 339.0,
+     "floor_mean_E": [
+      60.18828582763672,
+      71.45156860351562,
+      61.75857925415039
+     ],
+     "mask_covered": 0.6297634840011597,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 81.5,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 84.1,
+    "bytes": 206508
+   },
+   {
+    "i": 18,
+    "file": "data/day/sun_18.webp",
+    "time_local": "13:30 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 77.293,
+    "sun_elevation_geometric_deg": 77.289,
+    "sun_azimuth_compass_deg": 225.592,
+    "sun_phi_scene_deg": -94.592,
+    "sky_sun_rotation_deg": 184.592,
+    "lamp": {
+     "strength": 151.12257385253906,
+     "color": [
+      1.0,
+      0.8341110348701477,
+      0.6759856343269348
+     ]
+    },
+    "bake": {
+     "cache": "day_f5165733fae39eab.npz",
+     "photons": 95530176,
+     "seconds": 348.1,
+     "floor_mean_E": [
+      64.53865814208984,
+      76.72985076904297,
+      66.24999237060547
+     ],
+     "mask_covered": 0.3819505572319031,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 81.0,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 83.8,
+    "bytes": 208164
+   },
+   {
+    "i": 19,
+    "file": "data/day/sun_19.webp",
+    "time_local": "13:55 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 73.059,
+    "sun_elevation_geometric_deg": 73.054,
+    "sun_azimuth_compass_deg": 240.885,
+    "sun_phi_scene_deg": -109.885,
+    "sky_sun_rotation_deg": 199.885,
+    "lamp": {
+     "strength": 150.88392639160156,
+     "color": [
+      1.0,
+      0.8332644701004028,
+      0.6734499335289001
+     ]
+    },
+    "bake": {
+     "cache": "day_ffe42bc864325c26.npz",
+     "photons": 95530176,
+     "seconds": 361.7,
+     "floor_mean_E": [
+      64.75334930419922,
+      77.20096588134766,
+      66.51837921142578
+     ],
+     "mask_covered": 0.552466869354248,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 80.7,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 83.4,
+    "bytes": 207872
+   },
+   {
+    "i": 20,
+    "file": "data/day/sun_20.webp",
+    "time_local": "14:20 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 68.263,
+    "sun_elevation_geometric_deg": 68.256,
+    "sun_azimuth_compass_deg": 250.442,
+    "sun_phi_scene_deg": -119.442,
+    "sky_sun_rotation_deg": 209.442,
+    "lamp": {
+     "strength": 150.51637268066406,
+     "color": [
+      1.0,
+      0.8319603204727173,
+      0.6695616245269775
+     ]
+    },
+    "bake": {
+     "cache": "day_c70f14cead1281d0.npz (new)",
+     "photons": 95530176,
+     "seconds": 199.9,
+     "floor_mean_E": [
+      62.303795908087686,
+      74.58490870670457,
+      64.0588727619871
+     ],
+     "mask_covered": 0.5927310585975647,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 80.6,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 297.2,
+    "bytes": 208938
+   },
+   {
+    "i": 21,
+    "file": "data/day/sun_21.webp",
+    "time_local": "14:45 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 63.216,
+    "sun_elevation_geometric_deg": 63.207,
+    "sun_azimuth_compass_deg": 257.085,
+    "sun_phi_scene_deg": -126.085,
+    "sky_sun_rotation_deg": 216.085,
+    "lamp": {
+     "strength": 150.0048828125,
+     "color": [
+      1.0,
+      0.830133318901062,
+      0.6641554236412048
+     ]
+    },
+    "bake": {
+     "cache": "day_479e9ba4c17b0359.npz",
+     "photons": 95530176,
+     "seconds": 427.6,
+     "floor_mean_E": [
+      58.54512405395508,
+      70.46372985839844,
+      60.24392318725586
+     ],
+     "mask_covered": 0.6016399264335632,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 80.1,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 82.8,
+    "bytes": 207886
+   },
+   {
+    "i": 22,
+    "file": "data/day/sun_22.webp",
+    "time_local": "15:10 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 58.046,
+    "sun_elevation_geometric_deg": 58.036,
+    "sun_azimuth_compass_deg": 262.149,
+    "sun_phi_scene_deg": -131.149,
+    "sky_sun_rotation_deg": 221.149,
+    "lamp": {
+     "strength": 149.321533203125,
+     "color": [
+      1.0,
+      0.8276973962783813,
+      0.6569942235946655
+     ]
+    },
+    "bake": {
+     "cache": "day_2f05463895ff591b.npz",
+     "photons": 95530176,
+     "seconds": 445.4,
+     "floor_mean_E": [
+      52.8547248840332,
+      64.0307846069336,
+      54.40498733520508
+     ],
+     "mask_covered": 0.6037480235099792,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 80.1,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 82.9,
+    "bytes": 199878
+   },
+   {
+    "i": 23,
+    "file": "data/day/sun_23.webp",
+    "time_local": "15:35 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 52.818,
+    "sun_elevation_geometric_deg": 52.805,
+    "sun_azimuth_compass_deg": 266.297,
+    "sun_phi_scene_deg": -135.297,
+    "sky_sun_rotation_deg": 225.297,
+    "lamp": {
+     "strength": 148.43362426757812,
+     "color": [
+      1.0,
+      0.8245145082473755,
+      0.6477278470993042
+     ]
+    },
+    "bake": {
+     "cache": "day_3baa4c6f3c628b69.npz",
+     "photons": 95530176,
+     "seconds": 450.6,
+     "floor_mean_E": [
+      46.22801208496094,
+      56.42503356933594,
+      47.546268463134766
+     ],
+     "mask_covered": 0.6048511862754822,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 79.8,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 82.5,
+    "bytes": 200128
+   },
+   {
+    "i": 24,
+    "file": "data/day/sun_24.webp",
+    "time_local": "16:00 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 47.567,
+    "sun_elevation_geometric_deg": 47.552,
+    "sun_azimuth_compass_deg": 269.888,
+    "sun_phi_scene_deg": -138.888,
+    "sky_sun_rotation_deg": 228.888,
+    "lamp": {
+     "strength": 147.2829132080078,
+     "color": [
+      1.0,
+      0.8203798532485962,
+      0.6358479261398315
+     ]
+    },
+    "bake": {
+     "cache": "day_86205f8aa9435bc8.npz",
+     "photons": 95530176,
+     "seconds": 464.6,
+     "floor_mean_E": [
+      39.42342758178711,
+      48.51469802856445,
+      40.42733383178711
+     ],
+     "mask_covered": 0.6050226092338562,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 79.1,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 81.8,
+    "bytes": 200872
+   },
+   {
+    "i": 25,
+    "file": "data/day/sun_25.webp",
+    "time_local": "16:25 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 42.315,
+    "sun_elevation_geometric_deg": 42.297,
+    "sun_azimuth_compass_deg": 273.13,
+    "sun_phi_scene_deg": -142.13,
+    "sky_sun_rotation_deg": 232.13,
+    "lamp": {
+     "strength": 145.79417419433594,
+     "color": [
+      1.0,
+      0.8149964809417725,
+      0.6206454634666443
+     ]
+    },
+    "bake": {
+     "cache": "day_a7f6d66b76f3ff20.npz",
+     "photons": 95530176,
+     "seconds": 444.2,
+     "floor_mean_E": [
+      32.69979476928711,
+      40.57634735107422,
+      33.31179428100586
+     ],
+     "mask_covered": 0.605929970741272,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 78.6,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 81.4,
+    "bytes": 197284
+   },
+   {
+    "i": 26,
+    "file": "data/day/sun_26.webp",
+    "time_local": "16:50 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 37.079,
+    "sun_elevation_geometric_deg": 37.057,
+    "sun_azimuth_compass_deg": 276.156,
+    "sun_phi_scene_deg": -145.156,
+    "sky_sun_rotation_deg": 235.156,
+    "lamp": {
+     "strength": 143.8388214111328,
+     "color": [
+      1.0,
+      0.8079039454460144,
+      0.6010518074035645
+     ]
+    },
+    "bake": {
+     "cache": "day_0fd02c1b2bb4115f.npz",
+     "photons": 95530176,
+     "seconds": 439.7,
+     "floor_mean_E": [
+      26.267616271972656,
+      32.84835433959961,
+      26.421894073486328
+     ],
+     "mask_covered": 0.6060210466384888,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 78.2,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 80.9,
+    "bytes": 190692
+   },
+   {
+    "i": 27,
+    "file": "data/day/sun_27.webp",
+    "time_local": "17:15 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 31.874,
+    "sun_elevation_geometric_deg": 31.847,
+    "sun_azimuth_compass_deg": 279.059,
+    "sun_phi_scene_deg": -148.059,
+    "sky_sun_rotation_deg": 238.059,
+    "lamp": {
+     "strength": 141.23385620117188,
+     "color": [
+      1.0,
+      0.7983691692352295,
+      0.575465977191925
+     ]
+    },
+    "bake": {
+     "cache": "day_4b8b5ca4daaa0522.npz",
+     "photons": 95530176,
+     "seconds": 452.8,
+     "floor_mean_E": [
+      20.30443000793457,
+      25.53612518310547,
+      19.963159561157227
+     ],
+     "mask_covered": 0.6058182716369629,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 78.0,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 80.7,
+    "bytes": 185906
+   },
+   {
+    "i": 28,
+    "file": "data/day/sun_28.webp",
+    "time_local": "17:40 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 26.711,
+    "sun_elevation_geometric_deg": 26.677,
+    "sun_azimuth_compass_deg": 281.903,
+    "sun_phi_scene_deg": -150.903,
+    "sky_sun_rotation_deg": 240.903,
+    "lamp": {
+     "strength": 137.65475463867188,
+     "color": [
+      1.0,
+      0.7851459383964539,
+      0.5413647294044495
+     ]
+    },
+    "bake": {
+     "cache": "day_b8f86f9560a19691.npz",
+     "photons": 95530176,
+     "seconds": 430.8,
+     "floor_mean_E": [
+      14.742772102355957,
+      18.567922592163086,
+      13.93149185180664
+     ],
+     "mask_covered": 0.6065385937690735,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 78.2,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 81.0,
+    "bytes": 179580
+   },
+   {
+    "i": 29,
+    "file": "data/day/sun_29.webp",
+    "time_local": "18:05 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 21.604,
+    "sun_elevation_geometric_deg": 21.562,
+    "sun_azimuth_compass_deg": 284.74,
+    "sun_phi_scene_deg": -153.74,
+    "sky_sun_rotation_deg": 243.74,
+    "lamp": {
+     "strength": 132.53076171875,
+     "color": [
+      1.0,
+      0.7659801244735718,
+      0.4946425259113312
+     ]
+    },
+    "bake": {
+     "cache": "day_1a9d3326a313e282.npz",
+     "photons": 95530176,
+     "seconds": 398.8,
+     "floor_mean_E": [
+      6.891108989715576,
+      8.622296333312988,
+      6.078447341918945
+     ],
+     "mask_covered": 0.6953935027122498,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 79.5,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 82.2,
+    "bytes": 167782
+   },
+   {
+    "i": 30,
+    "file": "data/day/sun_30.webp",
+    "time_local": "18:30 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 16.569,
+    "sun_elevation_geometric_deg": 16.513,
+    "sun_azimuth_compass_deg": 287.615,
+    "sun_phi_scene_deg": -156.615,
+    "sky_sun_rotation_deg": 246.615,
+    "lamp": {
+     "strength": 124.7241439819336,
+     "color": [
+      1.0,
+      0.7363372445106506,
+      0.42824190855026245
+     ]
+    },
+    "bake": {
+     "cache": "day_c94d7903e0e56b94.npz",
+     "photons": 95530176,
+     "seconds": 301.9,
+     "floor_mean_E": [
+      0.8955761790275574,
+      1.0932161808013916,
+      0.6959325671195984
+     ],
+     "mask_covered": 0.855087399482727,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 84.2,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 86.8,
+    "bytes": 135310
+   },
+   {
+    "i": 31,
+    "file": "data/day/sun_31.webp",
+    "time_local": "18:55 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 11.624,
+    "sun_elevation_geometric_deg": 11.545,
+    "sun_azimuth_compass_deg": 290.565,
+    "sun_phi_scene_deg": -159.565,
+    "sky_sun_rotation_deg": 249.565,
+    "lamp": {
+     "strength": 111.7137680053711,
+     "color": [
+      1.0,
+      0.6859480142593384,
+      0.3299649655818939
+     ]
+    },
+    "bake": {
+     "cache": "day_e5af4242cc4f5aeb.npz",
+     "photons": 95530176,
+     "seconds": 278.9,
+     "floor_mean_E": [
+      8.706878312314793e-18,
+      1.0117082290374796e-17,
+      5.347809927709948e-18
+     ],
+     "mask_covered": 0.9968892931938171,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 85.6,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 88.5,
+    "bytes": 125502
+   },
+   {
+    "i": 32,
+    "file": "data/day/sun_32.webp",
+    "time_local": "19:20 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 6.802,
+    "sun_elevation_geometric_deg": 6.674,
+    "sun_azimuth_compass_deg": 293.628,
+    "sun_phi_scene_deg": -162.628,
+    "sky_sun_rotation_deg": 252.628,
+    "lamp": {
+     "strength": 86.85798645019531,
+     "color": [
+      1.0,
+      0.587369441986084,
+      0.18224376440048218
+     ]
+    },
+    "bake": {
+     "cache": "day_879e99984a74b3bc.npz",
+     "photons": 95530176,
+     "seconds": 273.7,
+     "floor_mean_E": [
+      3.1168438450600225e-18,
+      3.163969151737781e-18,
+      1.0825938231819716e-18
+     ],
+     "mask_covered": 1.0,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 86.5,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 89.2,
+    "bytes": 114092
+   },
+   {
+    "i": 33,
+    "file": "data/day/sun_33.webp",
+    "time_local": "19:45 PDT",
+    "date": "2026-06-21",
+    "lat": 32.72,
+    "lon": -117.16,
+    "sun_elevation_deg": 2.205,
+    "sun_elevation_geometric_deg": 1.918,
+    "sun_azimuth_compass_deg": 296.839,
+    "sun_phi_scene_deg": -165.839,
+    "sky_sun_rotation_deg": 255.839,
+    "lamp": {
+     "strength": 33.308258056640625,
+     "color": [
+      1.0,
+      0.3641864061355591,
+      0.006849484518170357
+     ]
+    },
+    "bake": {
+     "cache": "day_f7c49f3b42d25903.npz",
+     "photons": 95530176,
+     "seconds": 155.1,
+     "floor_mean_E": [
+      3.455334785414365e-19,
+      2.234439465740824e-19,
+      4.657081778636098e-21
+     ],
+     "mask_covered": 1.0,
+     "nsub": 6,
+     "texel": 0.004
+    },
+    "render_seconds": 87.4,
+    "samples": 512,
+    "adaptive": [
+     0.01,
+     64
+    ],
+    "total_seconds": 90.0,
+    "bytes": 74782
+   }
+  ],
+  "site": {
+   "lat": 32.72,
+   "lon": -117.16,
+   "date": "2026-06-21",
+   "utc_offset": -7,
+   "bearing_of_scene_x_deg": 131.0,
+   "note": "fictional site rotation of the finals (DESIGN 18); NOAA solar algorithm"
+  },
+  "exposure_final": -3.5,
+  "look": "AgX - Base Contrast",
+  "method": "per frame: Nishita sky + sun lamp recalibrated (t00c), own forward photon bake of the sun through the water surface (penumbra-correct shadow mask, sub slices), tdg gate, Cycles OptiX, OIDN",
+  "encoding": "AgX (look as the day final) at fixed film exposure -3.5 EV, lens vignetting and glare as the final; sRGB WebP q86"
+ },
+ "total_bytes": 53836418
+}
